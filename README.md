@@ -1,5 +1,7 @@
 # OUSIF Risk Reduction
 
+> **已迁移**：本仓库已连同完整提交历史并入 [ousif-connector-core](https://github.com/OUSIF-ose/ousif-connector-core) 的 [`packages/risk-reduction`](https://github.com/OUSIF-ose/ousif-connector-core/tree/main/packages/risk-reduction) 目录，后续开发、Issue 和 PR 都在那里进行。本仓库不再更新，以下内容仅供追溯。
+
 > 独立风险减量与保险中台领域库：风险事件、设备、操作者、演示评分、减量措施、整机与零部件数据库、检测维保、服务权益、模拟保单及证据清单。不自动决定保险费率、承保、保险责任或赔付。
 
 [Read the complete English translation](README.en.md)
