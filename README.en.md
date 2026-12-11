@@ -1,5 +1,7 @@
 # OUSIF Risk Reduction
 
+> **Moved:** this repository has been merged, with its full commit history, into [`packages/risk-reduction`](https://github.com/OUSIF-ose/ousif-connector-core/tree/main/packages/risk-reduction) of [ousif-connector-core](https://github.com/OUSIF-ose/ousif-connector-core). Development, issues and pull requests continue there. This repository is no longer updated; the content below is kept for reference only.
+
 > Independent risk-reduction and insurance-platform domain library: risk events, devices, operators, demonstration assessments, mitigation, asset/component databases, inspection and maintenance, service entitlements, simulated policies and evidence manifests. It never determines premiums, underwriting, coverage liability or payment automatically.
 
 [阅读完整中文版](README.md)
